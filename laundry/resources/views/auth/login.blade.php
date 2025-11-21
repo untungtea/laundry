@@ -1,0 +1,1 @@
+<form method='post' action='/login'>@csrf Username: <input name='username'> Password: <input name='password' type='password'><button>Login</button></form>

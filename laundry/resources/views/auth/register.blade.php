@@ -1,0 +1,1 @@
+<form method='post' action='/register'>@csrf Name: <input name='name'> Username: <input name='username'> Phone: <input name='phone'> Password: <input name='password' type='password'><button>Register</button></form>

@@ -1,0 +1,1 @@
+<form method='post' action='/orders'>@csrf Service: <select name='service_type'><option value='kg'>Per Kg</option><option value='item'>Per Item</option></select> Weight: <input name='weight'> Price: <input name='price'><button>Order</button></form>

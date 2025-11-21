@@ -1,0 +1,1 @@
+<h1>Orders</h1>@foreach($orders as $o)<div>{{ $o->order_code }} - {{ $o->status }} - <a href="/orders/{{ $o->id }}">view</a></div>@endforeach<a href="/orders/create">Create</a>

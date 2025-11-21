@@ -1,0 +1,13 @@
+require('dotenv').config();
+const express = require('express');
+const bodyParser = require('body-parser');
+const { sequelize } = require('./models');
+const orderRoutes = require('./routes/orders');
+const authRoutes = require('./routes/auth');
+const app = express();
+app.use(bodyParser.json());
+app.use('/auth', authRoutes);
+app.use('/orders', orderRoutes);
+app.get('/', (req,res)=> res.send('Laundry NodeJS Full'));
+const PORT = process.env.PORT || 3000;
+sequelize.sync().then(()=> app.listen(PORT, ()=> console.log('Listening', PORT)));

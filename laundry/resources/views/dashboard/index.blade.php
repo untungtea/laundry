@@ -1,0 +1,1 @@
+<h1>Dashboard</h1><p>Total Orders: {{ $totalOrders }} Revenue: {{ $revenue }} Pending: {{ $pending }}</p>

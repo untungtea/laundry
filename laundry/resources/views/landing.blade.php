@@ -1,0 +1,1 @@
+<h1>Welcome to Laundry</h1><p><a href="/register">Register</a> | <a href="/login">Login</a></p>

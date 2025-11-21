@@ -1,0 +1,1 @@
+<h1>Invoice {{ $order->order_code }}</h1><p>Customer: {{ $order->user->name }}</p><p>Price: {{ $order->price }}</p>
